@@ -1,0 +1,273 @@
+
+
+<!DOCTYPE html>
+{% load static %}
+<html lang="ky">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Комуз күүлөрү — Кыргыз мурасы</title>
+
+    <link rel="stylesheet" href="{% static 'css/melodies.css' %}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body class="melodies-page">
+
+<header class="music-header">
+
+    <a href="/" class="logo">КОМУЗ<span>.</span></a>
+
+    <nav>
+        <a href="/">Башкы бет</a>
+        <a href="/melodies/" class="active">Күүлөр</a>
+        <a href="/learn/">Үйрөнүү</a>
+    </nav>
+
+    <a href="/register/" class="header-button">
+        Катталуу ↗
+    </a>
+
+</header>
+
+
+<main>
+
+    <!-- БАШКЫ БӨЛҮМ -->
+
+    <section class="music-hero">
+
+        <div class="music-hero-content">
+
+            <p class="section-label">
+                КЫРГЫЗ МУЗЫКАСЫНЫН МУРАСЫ
+            </p>
+
+            <h1>
+                Тарыхты<br>
+                <span>камтыган</span><br>
+                күүлөр
+            </h1>
+
+            <p class="hero-description">
+                Комуздун ар бир күүсү — сөзсүз баяндалган тарых.
+                Кыргыздын салттуу күүлөрүн угуп, алардын
+                мукам үнүн сезип, муундардын байланышын түшүн.
+            </p>
+
+            <a href="#collection" class="music-button">
+                Күүлөр жыйнагына өтүү ↓
+            </a>
+
+        </div>
+
+        <div class="music-hero-image">
+
+            <img
+                src="{% static 'images/komuz-music.jpg' %}"
+                alt="Комуз чертип жаткан кыргыз музыканты"
+            >
+
+            <div class="photo-label">
+                <span>КЫРГЫЗ МУРАСЫ</span>
+                <span>01 / КҮҮЛӨР</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- КИРИШҮҮ -->
+
+    <section class="music-intro">
+
+        <p>ҮЧ КЫЛ — БИР ДҮЙНӨ</p>
+
+        <h2>Ар бир күүнүн өз тарыхы бар</h2>
+
+        <p>
+            Жумшак жана мукам күүлөрдөн тартып,
+            ылдам жана чеберчилик менен аткарылган
+            чыгармаларга чейин. Кыргыз элинин
+            музыкалык маданияты менен тааныш.
+        </p>
+
+    </section>
+
+
+    <!-- КҮҮЛӨР ЖЫЙНАГЫ -->
+
+    <section class="collection" id="collection">
+
+        <div class="collection-heading">
+
+            <div>
+                <p class="section-label">МУЗЫКАЛЫК ЖЫЙНАК</p>
+                <h2>Салттын мукам үнүн ук</h2>
+            </div>
+
+            <p class="collection-note">
+                Күүнү тандап,<br>
+                анын тарыхына сүңгү
+            </p>
+
+        </div>
+
+
+        <div class="music-grid">
+
+
+            <!-- 1-КАРТОЧКА -->
+
+            <article class="music-card">
+
+                <div class="card-image">
+
+                    <img
+                        src="{% static 'images/komuz-1.jpg' %}"
+                        alt="Кыргыз комузу"
+                    >
+
+                    <span class="card-number">01</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <p class="card-category">САЛТТУУ КҮҮ</p>
+
+                    <h3>Камбаркан</h3>
+
+                    <p class="card-description">
+                        Кыргыздын аспаптык музыкасынын
+                        белгилүү күү салттарынын бири.
+                    </p>
+
+                    <audio controls preload="none">
+                        <source src="{% static 'audio/kambar-kan.mp3' %}"
+                                type="audio/mpeg">
+                        Браузериң аудиону ойнотууну колдобойт.
+                    </audio>
+
+                </div>
+
+            </article>
+
+
+            <!-- 2-КАРТОЧКА -->
+
+            <article class="music-card">
+
+                <div class="card-image">
+
+                    <img
+                        src="{% static 'images/komuz-2.jpg' %}"
+                        alt="Комуз чертүү"
+                    >
+
+                    <span class="card-number">02</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <p class="card-category">ЭЛДИК МУЗЫКА</p>
+
+                    <h3>Маш ботой</h3>
+
+                    <p class="card-description">
+                        Кыргыз элинин жаратылышы жана
+                        элдик салттары менен байланышкан күү.
+                    </p>
+
+                    <audio controls preload="none">
+                        <source src="{% static 'audio/mash-botoi.mp3' %}"
+                                type="audio/mpeg">
+                        Браузериң аудиону ойнотууну колдобойт.
+                    </audio>
+
+                </div>
+
+            </article>
+
+
+            <!-- 3-КАРТОЧКА -->
+
+            <article class="music-card">
+
+                <div class="card-image">
+
+                    <img
+                        src="{% static 'images/komuz-3.jpg' %}"
+                        alt="Комуз кармаган кыргыз музыканты"
+                    >
+
+                    <span class="card-number">03</span>
+
+                </div>
+
+                <div class="card-content">
+
+                    <p class="card-category">АСПАПТЫК МУЗЫКА</p>
+
+                    <h3>Кербез күү</h3>
+
+                    <p class="card-description">
+                        Комуздун өзгөчө мукам үнүн
+                        жана көркөмдүгүн сезип көр.
+                    </p>
+
+                    <audio controls preload="none">
+                        <source src="{% static 'audio/kerbez-kuu.mp3' %}"
+                                type="audio/mpeg">
+                        Браузериң аудиону ойнотууну колдобойт.
+                    </audio>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ЖЫЙЫНТЫК БӨЛҮМ -->
+
+    <section class="music-banner">
+
+        <p>КЫРГЫЗ МУЗЫКАСЫНЫН МУРАСЫ</p>
+
+        <h2>
+            Үч кыл.<br>
+            Түгөнгүс тарых.
+        </h2>
+
+        <a href="/learn/" class="banner-button">
+            Комуз черткенди үйрөн ↗
+        </a>
+
+    </section>
+
+</main>
+
+
+<footer class="music-footer">
+
+    <a href="/" class="logo">КОМУЗ<span>.</span></a>
+
+    <p>© 2026 Кыргыз музыкалык мурасы</p>
+
+</footer>
+
+</body>
+</html>

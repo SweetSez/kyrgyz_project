@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КОМУЗ — Кыргыз элинин күүлөрү</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="/" class="logo">КОМУЗ<span>.</span></a>
+
+    <nav>
+        <a href="#about">Проект жөнүндө</a>
+        <a href="/melodies/">Күүлөрү</a>
+        <a href="/learn/">үйрөнүү</a>
+    </nav>
+
+    <a href="/register/" class="nav-button">Катталуу ↗</a>
+</header>
+
+<main>
+    <section class="hero" id="about">
+
+        <div class="hero-content">
+            <p class="eyebrow">
+                КЫРГЫЗ ЭЛИНИН МУРАСЫ
+            </p>
+
+            <h1>
+                Комуз күүсүнөн<br>
+                <span>кыргыздын</span> жан дүйнөсүн<br>
+                ук
+            </h1>
+
+            <p class="description">
+                Комуз дүйнөсүн ач — бул аспапта кыргыз элинин тарыхы, каада-салты жана жан дүйнөсү жашайт. Даңазалуу күүлөрдү угуп, аларды өзүң черткенди үйрөн.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="/register/" class="btn-primary">
+                    Катталуу <span>↗</span>
+                </a>
+
+                <a href="/melodies/" class="btn-secondary">
+                    <span class="play-icon">▶</span>
+                    Күүлөрдү угуу
+                </a>
+            </div>
+
+            <div class="hero-note">
+                <span class="note-line"></span>
+                Муундан муунга жаңырган салт.
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <div class="image-frame">
+                <img
+                    src="{% static 'images/komuz-hero.jpg' %}"
+                    alt="Кыргыздын улуттук музыкалык аспабы — комуз"
+                >
+            </div>
+
+            <div class="image-caption">
+                <span>01 / 03</span>
+                <span>Комуз</span>
+            </div>
+
+            <div class="decorative-circle"></div>
+        </div>
+
+        <div class="vertical-text">
+            КЫРГЫЗ МАДАНИЙ МУРАСЫ
+        </div>
+
+    </section>
+
+    <section class="intro">
+        <p>ҮЧ КЫЛ — БИР ДҮЙНӨ</p>
+        <h2>Үч кыл. Түгөнгүс тарых.</h2>
+        <p>
+            Кыргызстандын музыкалык мурасы менен тааныш, салттардын үнүн туй жана өзүң үчүн комуз дүйнөсүн ач.
+        </p>
+    </section>
+</main>
+
+<footer>
+    <a href="/" class="logo">КОМУЗ<span>.</span></a>
+    <p>© Кыргызстандын музыкалык мурасы</p>
+</footer>
+
+</body>
+</html>
